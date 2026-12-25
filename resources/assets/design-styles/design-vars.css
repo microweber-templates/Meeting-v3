@@ -1,7 +1,7 @@
 /* =============================================================================
    Meeting template — design tokens (design-vars layer).
    Standalone Base child. Palette ported from the legacy Meeting (Big-based)
-   template: blue primary (#f4a261 / #e76f51 accents), Jost typography.
+   template: sandy-orange primary (#f4a261 / #e76f51 accents), Jost typography.
 
    Loaded by Base's master.blade.php as <link id="mw-template-design-vars-child">:
    AFTER Base's default design-vars.css (so this template's identity wins) and
@@ -12,16 +12,16 @@
     --mw-primary-color: #f4a261;
     --mw-link-color: #f4a261;
     --mw-header-background-color: #ffffff;
-    --mw-header-link-color: #212529;
+    --mw-header-link-color: #f4a261;
     --mw-header-link-hover-color: #f4a261;
-    --mw-footer-primary-color: #212529;
+    --mw-footer-primary-color: #f4a261;
     --mw-footer-link-color: #2b2b2b;
     --mw-footer-button-background-color: #f4a261;
-    --mw-footer-button-background-hover-color: #0033b0;
+    --mw-footer-button-background-hover-color: #e76f51;
     --mw-btn-padding-block: 12px;
     --mw-btn-padding-inline: 32px;
     --mw-btn-background-color: #f4a261;
-    --mw-btn-background-hover-color: #0033b0;
+    --mw-btn-background-hover-color: #e76f51;
     --mw-btn-border-color: #f4a261;
     --mw-btn-secondary-background-color: #212529;
     --mw-btn-secondary-background-hover-color: #f4a261;

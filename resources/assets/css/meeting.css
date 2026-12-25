@@ -118,17 +118,17 @@ body.Meeting .header-section-p {
 body.Meeting .btn-primary {
     --bs-btn-bg: #f4a261;
     --bs-btn-border-color: #f4a261;
-    --bs-btn-hover-bg: #0033b0;
-    --bs-btn-hover-border-color: #0033b0;
-    --bs-btn-active-bg: #0033b0;
+    --bs-btn-hover-bg: #e76f51;
+    --bs-btn-hover-border-color: #e76f51;
+    --bs-btn-active-bg: #e76f51;
     background-color: #f4a261;
     border-color: #f4a261;
     color: #ffffff;
 }
 
 body.Meeting .btn-primary:hover {
-    background-color: #0033b0;
-    border-color: #0033b0;
+    background-color: #e76f51;
+    border-color: #e76f51;
     color: #ffffff;
 }
 
