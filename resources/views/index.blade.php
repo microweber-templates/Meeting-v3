@@ -21,7 +21,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
-    <link rel="stylesheet" href="{{ template_asset('css/meeting.css') }}?v=1">
+    <link rel="stylesheet" href="{{ template_asset('css/meeting.css') }}?v=2">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 </head>
@@ -32,7 +32,7 @@ description: Home
             <div class="navigation-holder">
                 <div class="container-fluid px-md-5">
                     <div class="row align-items-center">
-                        <module type="logo" class="col-auto col-xl-4 mw-big-header-logo w-auto align-self-center px-0"/>
+                        <a href="{{ site_url() }}" class="col-auto col-xl-4 w-auto align-self-center px-0 meeting-wordmark" style="font-family:Jost,sans-serif;font-weight:700;font-size:26px;color:#22272e;text-decoration:none;letter-spacing:-.01em">Summit<span style="color:#f4a261">.</span></a>
                         <div class="col d-flex align-items-center justify-content-end">
                             <module type="menu" name="header_menu" template="navbar"/>
                         </div>
@@ -155,8 +155,8 @@ description: Home
             <div class="row text-md-start text-center">
                 <div class="col-lg-5 col">
                     <div class="edit" field="meeting-footer-about" rel="global">
-                        <p class="fw-bold">Website Builder and CMS</p>
-                        <small>Microweber is a website builder and content management system of new generation.</small>
+                        <p class="fw-bold">Summit</p>
+                        <small>The two-day gathering for people building what comes next &mdash; talks, workshops and the hallway chats that spark everything.</small>
                     </div>
                     <module type="menu" name="footer_menu" template="simple" class="footer-19-menu d-flex justify-content-lg-start justify-content-center ps-0 mt-3"/>
                 </div>
@@ -187,7 +187,7 @@ description: Home
                         <small>© All Rights Reserved.</small>
                     </div>
                     <div class="col-sm-6 mb-0 text-md-end text-center">
-                        <small>{{ powered_by_link() }}</small>
+                        <small>{!! powered_by_link() !!}</small>
                     </div>
                 </div>
             </div>
