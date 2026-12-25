@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/meeting",
+    "description": "Meeting — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "meeting",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://meeting.sites.microweber.page/",
+        "target-dir": "Meeting"
+    },
+    "license": "MIT"
+}
