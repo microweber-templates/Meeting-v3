@@ -50,9 +50,9 @@ description: Home
                 <div class="container hero-copy">
                     <div class="row text-center">
                         <div class="col-12 col-lg-10 mx-auto">
-                            <h1 class="header-section-title">Describe your company</h1>
-                            <p class="header-section-p">Describe your company and services with few words and explain why you are the best choice.</p>
-                            <a class="btn btn-primary btn-lg px-5" href="#">Call to action</a>
+                            <h1 class="header-section-title">Where great ideas meet</h1>
+                            <p class="header-section-p">Join industry leaders for summits, conferences and hands-on workshops designed to inspire, connect and move your business forward.</p>
+                            <a class="btn btn-primary btn-lg px-5" href="#">Get tickets</a>
                         </div>
                     </div>
                 </div>
@@ -62,28 +62,28 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h4 class="section-title">The Feature Title</h4>
+                            <h4 class="section-title">Everything Your Event Needs</h4>
                         </div>
                     </div>
                     <div class="row text-center mt-5">
                         <div class="mx-auto col-6 col-sm-4 mb-5 text-center">
                             <i class="features-skin-2-icons mb-2 mw-micon-Add-User"></i>
                             <div class="text-center mt-4">
-                                <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                                <p>Easy registration and flexible ticket tiers get your whole team in the room, with badges and agendas ready on arrival.</p>
                             </div>
                             <a class="btn btn-outline-primary btn-md mt-3" href="#">Learn More</a>
                         </div>
                         <div class="mx-auto col-6 col-sm-4 mb-5 text-center">
                             <i class="features-skin-2-icons mb-2 mw-micon-Add-UserStar"></i>
                             <div class="text-center mt-4">
-                                <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                                <p>Keynotes and expert-led workshops from speakers who share practical lessons you can apply the very next day.</p>
                             </div>
                             <a class="btn btn-outline-primary btn-md mt-3" href="#">Learn More</a>
                         </div>
                         <div class="mx-auto col-6 col-sm-4 mb-5 text-center">
                             <i class="features-skin-2-icons mb-2 mw-micon-Administrator"></i>
                             <div class="text-center mt-4">
-                                <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                                <p>Modern meeting rooms and breakout spaces with full AV support, catering and a dedicated team to run every session smoothly.</p>
                             </div>
                             <a class="btn btn-outline-primary btn-md mt-3" href="#">Learn More</a>
                         </div>
@@ -95,10 +95,10 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-10 mx-auto">
-                            <h1 class="section-title">Share your story <br> with a video</h1>
+                            <h1 class="section-title">Relive the last summit <br> in under two minutes</h1>
                             <p class="section-lead">
-                                Authenticity is key. <br> Share your journey, your passion, and the real reason behind your venture. <br>
-                                People connect with genuine stories.
+                                Packed halls, sharp ideas. <br> See the keynotes, the workshops and the connections that made it unforgettable. <br>
+                                Then save your seat for the next one.
                             </p>
                             <module type="video" template="default"/>
                         </div>
@@ -119,10 +119,10 @@ description: Home
                             <div class="mb-4 icon-size-64px">
                                 <i class="mw-micon-Anchor icon-size-64px"></i>
                             </div>
-                            <h3 class="section-title">Your Story Should Evolve Over Time</h3>
-                            <p class="section-lead mb-3">Update your audience on new developments and how
+                            <h3 class="section-title">Every Event Better Than the Last</h3>
+                            <p class="section-lead mb-3">We act on attendee feedback to sharpen each agenda and
                                 <br>
-                                you're overcoming challenges.
+                                deliver an even stronger program every season.
                             </p>
                         </div>
                     </div>
@@ -139,8 +139,8 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h5 class="section-title">Pictures In The Sky</h5>
-                            <p class="section-lead">The $79 iWork '08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application. At first glance, Numbers is an elegant no-brainer for anyone migrating from Microsoft Excel.</p>
+                            <h5 class="section-title">What Attendees Say</h5>
+                            <p class="section-lead">Thousands of professionals have joined our conferences and workshops. Here is what they say about the speakers, the venues and the connections they made on site.</p>
                         </div>
                     </div>
                     <module type="testimonials" template="skin-10"/>
